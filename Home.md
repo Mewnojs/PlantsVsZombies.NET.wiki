@@ -11,7 +11,7 @@ PlantVsZombies.NET是一个移植项目，旨在将面向Windows Phone 7的《�
 
 ## 通过内置WebSocket服务器访问IronPython交互式环境
 
-1. 启动游戏，使用WebSocket客户端连接`ws://localhost:8800/Py`, 也可使用`IronPyInteractiveClient_WPF`项目作为客户端
+1. 启动游戏，使用WebSocket客户端连接`ws://localhost:8080/Py`, 也可使用`IronPyInteractiveClient_WPF`项目作为客户端
 2. 直接发送Python指令即可
 
 [关于IronPython的更多信息](https://github.com/IronLanguages/ironpython3/wiki)
