@@ -4,7 +4,7 @@
 PlantVsZombies.NET是一个移植项目，旨在将面向Windows Phone 7的《植物大战僵尸》放到现代Windows、Linux、Android设备上运行，并基于.NET和XNA/MonoGame生态创建一个易于修改的版本。
 
 # 编译教程
-[如何编译项目](./编译项目与发布.md)
+[如何编译项目](./编译项目与发布)
 
 # 使用教程
 下面是一些帮助你使用本项目的教程，也适用于基于此项目发行的版本。
@@ -43,7 +43,7 @@ def PeaButterHOOK(orig, self, theX, theY, theRO, theRow, pType):
 M.On.Lawn.Board.AddProjectile += PeaButterHOOK  
 ```
 
-关于`LawnMod`的API请见[这里](./API%20Reference%20LawnMod.md)
+关于`LawnMod`的API请见[这里](./API%20Reference%20LawnMod)
 
 # 问题与回答
 
@@ -54,7 +54,7 @@ PlantsVsZombies.NET中的存档文件存储在`IsolatedStorageFile.GetUserStoreF
      - 在Windows设备中，不同路径启动的游戏会有不同存档路径，与PC版行为不同，请务必注意
 
 ## 报错“没有 `Arial.xnb` 文件” / Android版启动时直接崩溃
-请检查[编译指南](./编译项目与发布.md)，这可能是由于你没有正确放置资源文件。
+请检查[编译指南](./编译项目与发布)，这可能是由于你没有正确放置资源文件。
 
 # 联系我们
 QQ群聊：884792079
